@@ -1,0 +1,1 @@
+The main technical challenge was producing some visualizations of the visible graph equivalence classes.
