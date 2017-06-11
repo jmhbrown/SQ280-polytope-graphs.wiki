@@ -16,4 +16,4 @@ For some
 
 ![](http://chart.apis.google.com/chart?cht=tx&chs=25&chl=g\in\mathrm{Sym}(G),%20%5C%3B\lambda\in\mathbb{R})
 
-Are the two related? We suspect that if two vectors are related by a transformation in the symmetry group, then they will induce isomorphic visible graphs. Based on the example with the ![cube](Question:-The-Cube), it's clear that equivalence does not following in both directions - the graph based equivalence is strictly courser.
+Are the two related? We suspect that if two vectors are related by a transformation in the symmetry group, then they will induce isomorphic visible graphs. Based on the example with the [[cube|Question:-The-Cube]], it's clear that equivalence does not following in both directions - the graph based equivalence is strictly courser.
