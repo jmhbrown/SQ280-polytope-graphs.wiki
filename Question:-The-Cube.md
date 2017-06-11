@@ -6,12 +6,17 @@ Based on physical intuition alone, we can expect to find three distinct graphs. 
 
 ![Surface Graphs](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/cube_graph_surface.png)
 
-If, alternatively, we project along any other vectors of the form ![](http://chart.apis.google.com/chart?cht=tx&chl=(\cos\theta,\\;\sin\theta,\\;0)), ![](http://chart.apis.google.com/chart?cht=tx&chl=(\sin\phi,\\;0\\;,\cos\phi)), or ![](http://chart.apis.google.com/chart?cht=tx&chl=(0,\\;\sin\phi,\\;\cos\phi)) - or any scalar multiple of those vectors - we'll get a graph like this one:
+If, alternatively, we project along any other vectors of the form
+
+![](http://chart.apis.google.com/chart?cht=tx&chs=25&chl=(\lambda\cos\theta,%5C%3B\lambda\sin\theta,%5C%3B0),%5C%3B(\lambda\sin\phi,%5C%3B0,%5C%3B\lambda\cos\phi),%5C%3B(0,%5C%3B\lambda\sin\phi,%5C%3B\lambda\cos\phi),%5C%3B%5C%3B\lambda\in\mathbb{R}\setminus%5C%7B0%5C%7D)
+
+
+We'll get a graph like this one:
 
 ![Edge Graphs](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/cube_graph_edge.png)
 
-Any other vector will product the following graph
+All other vectors will produce the following graph
 
 ![Vertex Graphs](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/cube_graph_vertex.png)
 
-Notably, every graph can be obtained by projecting along a surface, an edge, or a vertex.
+Notably, every graph can be obtained by projecting along a surface, an edge, or a vertex. This is not always the case. (See [[the buckyball|Question:-Visualization#a-buckyball]] example - this polyhedron has only 5 distinct graphs associated with projections along its vertices, edges, and faces but we managed to find 44 distinct graphs.)
