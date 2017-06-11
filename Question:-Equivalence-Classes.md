@@ -1,0 +1,1 @@
+We considered the equivalence relation induced by the visible graphs.
