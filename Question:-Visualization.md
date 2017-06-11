@@ -28,18 +28,28 @@ Finally, we use the Tachyon ray casting engine to make an actual image. There ar
 Here are some of the nicer visuals we produced.
 
 ### An Icosahedron
-Projected on a triangulations with 1024 and 4096 faces:
+Projected on a triangulations with 1024 vertices:
 
+![](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/icosa_sphere_1024.png)
+
+With 4098 vertices:
+
+![](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/icosa_sphere_4096.png)
 
 ### A Dodecahedron
-Projected on a triangulations with 1024 and 4096 faces: (Note: Yes, this is identical to the icosahedron.)
+Projected on a triangulations with 1026 vertices:
 
+![](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/dodeca_sphere_1024.png)
+
+With 4098 vertices:
+
+![](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/dodeca_sphere_4096.png)
 
 ### A Buckyball
-Projected on a triangulation with 1024 faces:
+Projected on a triangulation with 1026 vertices:
 
 ![1024 Sides](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/bb_sphere_1024.png)
 
-Projected on a triangulation with 4096 faces:
+With 4098 vertices:
 
 ![4096 Sides](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/bb_sphere_4096.png)
