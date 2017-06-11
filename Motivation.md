@@ -8,4 +8,16 @@ From a outside observer’s viewpoint, only some of the edges and vertices are v
 ```
 g = VizGraph(P, v)
 ```
-denote the graph formed by the visible edges and vertices. The original goal of this project was to see what (if anything) could be learned from studying that collection of all possible visible graphs associated with a polyhedron.
+denote the graph formed by the visible edges and vertices.
+
+# Questions
+
+The original goal of this project was to see what (if anything) could be learned from studying that collection of all possible visible graphs associated with a polyhedron. With that goal in mind, we started with the following questions:
+
+* How well can we reconstruct a polyhedra based on its visible graphs?
+    i.e. Can we reconstruct the original vertex adjacency matrix? Can we decide how many sides the original polyhedra had? 
+* How many visible graphs does a given polyhedra have?
+* Is there a method for exhaustively finding all visible graphs?
+* What sort of equivalence classes does visible graph projection induce on the unit sphere? 
+    Say two vectors are equivalent if their associated graphs are isomorphic. How does this equivalence relate to other equivalence relations we could induce on a unit sphere? What do the equivalence classes look like?
+* Could we visualize the equivalence classes induced by visible graphs?
