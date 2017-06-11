@@ -36,6 +36,10 @@ Projected on a triangulations with 1024 and 4096 faces: (Note: Yes, this is iden
 
 
 ### A Buckyball
-Projected on a triangulations with 1024 and 4096 faces:
+Projected on a triangulation with 1024 faces:
 
-![1024 Sides](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/bb_sphere_1024.png) ![4096 Sides](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/bb_sphere_4096.png)
+![1024 Sides](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/bb_sphere_1024.png)
+
+Projected on a triangulation with 4096 faces:
+
+![4096 Sides](https://github.com/jmhbrown/SQ280-polytope-graphs/blob/master/docs/figures/bb_sphere_4096.png)
