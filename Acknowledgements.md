@@ -1,0 +1,3 @@
+I'm grateful to Jakub Byszewski, Jesus De Loera, and Wencin Poh for the conversations we had about this project early in it's conception. Their suggestions and insights helped clarify the problem statement and possible avenues of exploration. In particular, I owe Jakub credit for inspiring me to consider the equivalence classes of projection vectors.
+
+In addition, I would like to thank Justin Stimatze for patiently fielding a number of questions about computer graphics - particularly on matters concerning hidden surface removal and custom shaders.
